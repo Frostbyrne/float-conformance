@@ -1,0 +1,62 @@
+{
+ "seed": 20261207,
+ "files": {
+  "parse.jsonl": {
+   "rows": 60769,
+   "sha256": "b1f646d151dd7b16d5bd241233111e68c20ff54ee7298a3ef02702ee107de390"
+  },
+  "syntax.jsonl": {
+   "rows": 86,
+   "sha256": "b7d43def8e9e0734ab227c8a1045adf7661befa209522ad81dbad7e53b8a0a3a"
+  },
+  "print64.jsonl": {
+   "rows": 32429,
+   "sha256": "3d1fb8b5415481e66ef50c4b17c18576b6e408259f9286a684e275e0b3d97c6e"
+  },
+  "print32.jsonl": {
+   "rows": 29389,
+   "sha256": "501ced3c14dd79e3a58bed590b18fc0ef9934f327f36e02c538d1e01ea7b89e2"
+  }
+ },
+ "parse_classes": {
+  "halfway64": 10575,
+  "halfway32": 12750,
+  "boundary64": 108,
+  "boundary32": 106,
+  "famous": 30,
+  "long": 195,
+  "random64-17": 9995,
+  "random64-short": 7307,
+  "random32-9": 4981,
+  "random32-short": 4701,
+  "random-decimal": 9978,
+  "extreme": 43
+ },
+ "print64_classes": {
+  "halfway-neighbour": 4228,
+  "random": 20000,
+  "pow2": 2032,
+  "pow10": 1893,
+  "subnormal": 2179,
+  "integer": 91,
+  "misc": 3,
+  "zero": 1,
+  "nonfinite": 3,
+  "negative": 1999
+ },
+ "print32_classes": {
+  "halfway-neighbour": 4845,
+  "random": 19999,
+  "pow2": 22,
+  "pow10": 245,
+  "subnormal": 2181,
+  "integer": 91,
+  "misc": 3,
+  "zero": 1,
+  "nonfinite": 3,
+  "negative": 1999
+ },
+ "tao_lines": 5299993,
+ "tao_sha": "55d79b184b7d8fac2e143e89dc19b766ec4e54b8",
+ "parse_nonjson": 0
+}

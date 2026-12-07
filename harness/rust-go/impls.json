@@ -1,0 +1,12 @@
+{
+  "rust-std": ["./rust-harness", "rust-std"],
+  "rust-serde_json": ["./rust-harness", "rust-serde_json"],
+  "rust-serde_json-float_roundtrip": ["./rust-harness-rt", "rust-serde_json-float_roundtrip"],
+  "rust-simd-json": ["./rust-harness", "rust-simd-json"],
+  "rust-lexical-core": ["./rust-harness", "rust-lexical-core"],
+  "rust-ryu": ["./rust-harness", "rust-ryu"],
+  "go-strconv": ["./go-harness", "go-strconv"],
+  "go-encoding-json": ["./go-harness", "go-encoding-json"],
+  "go-goccy-json": ["./go-harness", "go-goccy-json"],
+  "go-jsoniter": ["./go-harness", "go-jsoniter"]
+}

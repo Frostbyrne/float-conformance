@@ -1,0 +1,156 @@
+{
+ "impl": "node-Number",
+ "argv": [
+  "./run-node",
+  "node-Number"
+ ],
+ "dir": "harness/js-py",
+ "started": "2026-12-07T06:42:02",
+ "info": {
+  "impl": "Node.js v22.23.4 (V8 12.4.254.21-node.57) Number(s) / String(x)",
+  "ops": [
+   "parse64",
+   "print64"
+  ],
+  "grammar": "general"
+ },
+ "grammar": "general",
+ "ops": [
+  "parse64",
+  "print64"
+ ],
+ "restarts": 0,
+ "seconds": 136.5,
+ "tested": {
+  "parse64": {
+   "corpus": 60769,
+   "syntax": 86,
+   "tao": 5299993
+  },
+  "print64": {
+   "corpus": 32429
+  }
+ },
+ "counts": {},
+ "notes": {
+  "parse64": {
+   "syntax_accepted_without_reference_value": 4,
+   "seconds": 135.0
+  },
+  "print64": {
+   "zero_sign_dropped": 1,
+   "nonfinite:0x7ff0000000000000=Infinity": 1,
+   "nonfinite:0xfff0000000000000=-Infinity": 1,
+   "nonfinite:0x7ff8000000000000=NaN": 1,
+   "seconds": 1.3
+  }
+ },
+ "syntax": {
+  "parse64": {
+   "+1": "accept:0x3ff0000000000000",
+   "+0.5e1": "accept:0x4014000000000000",
+   "-+1": "reject",
+   ".5": "accept:0x3fe0000000000000",
+   "-.5": "accept:0xbfe0000000000000",
+   "5.": "accept:0x4014000000000000",
+   "5.e3": "accept:0x40b3880000000000",
+   ".e1": "reject",
+   ".": "reject",
+   "": "accept:0x0000000000000000",
+   "-": "reject",
+   "+": "reject",
+   "01": "accept:0x3ff0000000000000",
+   "00.5": "accept:0x3fe0000000000000",
+   "-01.5": "accept:0xbff8000000000000",
+   "0001e2": "accept:0x4059000000000000",
+   "1e": "reject",
+   "1e+": "reject",
+   "1E-": "reject",
+   "e5": "reject",
+   "1.5e+5.5": "reject",
+   "1..2": "reject",
+   "1.2.3": "reject",
+   "1e5e5": "reject",
+   "0x1p-1074": "reject",
+   "0x1.fffffffffffffp1023": "reject",
+   "0x1.8p1": "reject",
+   "0X1P0": "reject",
+   "0x10": "accept:0x4030000000000000",
+   "-0x1p-1": "reject",
+   "0x.8p1": "reject",
+   "inf": "reject",
+   "-inf": "reject",
+   "+inf": "reject",
+   "Infinity": "accept:0x7ff0000000000000",
+   "-Infinity": "accept:0xfff0000000000000",
+   "INF": "reject",
+   "infinity": "reject",
+   "∞": "reject",
+   "nan": "reject",
+   "NaN": "reject",
+   "-nan": "reject",
+   "NAN": "reject",
+   "nan(123)": "reject",
+   "1_000": "reject",
+   "1_0.5": "reject",
+   "1.0_5": "reject",
+   "1e1_0": "reject",
+   "_1": "reject",
+   "1_": "reject",
+   "1__0": "reject",
+   " 1": "accept:0x3ff0000000000000",
+   "1 ": "accept:0x3ff0000000000000",
+   "\t1\n": "accept:0x3ff0000000000000",
+   " 1": "accept:0x3ff0000000000000",
+   "1.5f": "reject",
+   "1.5d": "reject",
+   "1.5F": "reject",
+   "1.5D": "reject",
+   "1.5L": "reject",
+   "1.5m": "reject",
+   "1,5": "reject",
+   "1,000.5": "reject",
+   "1'000": "reject",
+   "٣": "reject",
+   "１": "reject",
+   "1e５": "reject",
+   "−1": "reject",
+   "1·5": "reject",
+   "0.": "accept:0x0000000000000000",
+   "-0.": "accept:0x8000000000000000",
+   "1E5": "accept:0x40f86a0000000000",
+   "1e05": "accept:0x40f86a0000000000",
+   "1.0e+0005": "accept:0x40f86a0000000000",
+   "-0": "accept:0x8000000000000000",
+   "1e-0": "accept:0x3ff0000000000000",
+   "1E+2": "accept:0x4059000000000000",
+   "0e0": "accept:0x0000000000000000",
+   "-1.5E-3": "accept:0xbf589374bc6a7efa",
+   "\u00001": "reject",
+   "1\u0000": "reject",
+   "0b101": "accept:0x4014000000000000",
+   "0o17": "accept:0x402e000000000000",
+   "1/2": "reject",
+   "1e+-5": "reject",
+   "- 1": "reject"
+  }
+ },
+ "corpus": {
+  "parse.jsonl": {
+   "rows": 60769,
+   "sha256": "b1f646d151dd7b16d5bd241233111e68c20ff54ee7298a3ef02702ee107de390"
+  },
+  "syntax.jsonl": {
+   "rows": 86,
+   "sha256": "b7d43def8e9e0734ab227c8a1045adf7661befa209522ad81dbad7e53b8a0a3a"
+  },
+  "print64.jsonl": {
+   "rows": 32429,
+   "sha256": "3d1fb8b5415481e66ef50c4b17c18576b6e408259f9286a684e275e0b3d97c6e"
+  },
+  "print32.jsonl": {
+   "rows": 29389,
+   "sha256": "501ced3c14dd79e3a58bed590b18fc0ef9934f327f36e02c538d1e01ea7b89e2"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Pinned for CPython 3.14.x, linux x86_64 (manylinux wheels only).
+orjson==3.13.0 --hash=sha256:58a9619d88f8818d9ab6b39d70d203789457ba13c1ed5d274f33ce9ae7e81a36
+simplejson==4.3.0 --hash=sha256:c0eb226f43b76c1056d90b7e6998d5be3ed3f29e4467ecc4ee50c30d73c27fec
+ujson==6.1.0 --hash=sha256:7efd19d1af7fac349342b43364de764a924a83339341faec3fb7d06717931f36
+python-rapidjson==1.26 --hash=sha256:fd5e583a8334a90774a327a67ca986ac7443166a53a87d13f59ccd48bebc5e52
+numpy==2.5.5 --hash=sha256:c48960d420e90cf305cb1fde0d4e6082cc90512cda87a9acf0b6e04e91cf4abe

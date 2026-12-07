@@ -1,0 +1,11 @@
+{
+  "java-openjdk8": ["./run-jvm.sh", "jdk8", "java"],
+  "java-temurin21": ["./run-jvm.sh", "temurin21", "java"],
+  "java-openjdk26": ["./run-jvm.sh", "openjdk26", "java"],
+  "java-jackson": ["./run-jvm.sh", "temurin21", "jackson"],
+  "java-jackson-fast": ["./run-jvm.sh", "temurin21", "jackson-fast"],
+  "java-gson": ["./run-jvm.sh", "temurin21", "gson"],
+  "dotnet": ["./run-dotnet.sh", "dotnet"],
+  "dotnet-system-text-json": ["./run-dotnet.sh", "dotnet-stj"],
+  "dotnet-newtonsoft-json": ["./run-dotnet.sh", "dotnet-newtonsoft"]
+}

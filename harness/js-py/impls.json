@@ -1,0 +1,12 @@
+{
+  "node-Number": ["./run-node", "node-Number"],
+  "node-parseFloat": ["./run-node", "node-parseFloat"],
+  "node-json": ["./run-node", "node-json"],
+  "py-float": ["./run-py", "py-float"],
+  "py-json": ["./run-py", "py-json"],
+  "simplejson": ["./run-py", "simplejson"],
+  "orjson": ["./run-py", "orjson"],
+  "ujson": ["./run-py", "ujson"],
+  "python-rapidjson": ["./run-py", "python-rapidjson"],
+  "numpy": ["./run-py", "numpy"]
+}

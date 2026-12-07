@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/lua5.4 "/home/frost/float-conformance/harness/misc/lua/harness.lua" "$@"

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/php -n -d precision=14 -d serialize_precision=-1 -d memory_limit=-1 "/home/frost/float-conformance/harness/misc/php/harness.php" "$@"

@@ -1,0 +1,66 @@
+{
+ "impl": "ryu",
+ "argv": [
+  "./harness",
+  "ryu"
+ ],
+ "dir": "harness/c-cpp",
+ "started": "2026-12-07T06:31:19",
+ "info": {
+  "impl": "ryu master 4c0618b0e44f7ef027ebae05d2cc7812048f7c8f d2s/f2s",
+  "ops": [
+   "print64",
+   "print32"
+  ],
+  "grammar": "general"
+ },
+ "grammar": "general",
+ "ops": [
+  "print64",
+  "print32"
+ ],
+ "restarts": 0,
+ "seconds": 1.5,
+ "tested": {
+  "print64": {
+   "corpus": 32429
+  },
+  "print32": {
+   "corpus": 29389
+  }
+ },
+ "counts": {},
+ "notes": {
+  "print64": {
+   "nonfinite:0x7ff0000000000000=Infinity": 1,
+   "nonfinite:0xfff0000000000000=-Infinity": 1,
+   "nonfinite:0x7ff8000000000000=NaN": 1,
+   "seconds": 0.8
+  },
+  "print32": {
+   "nonfinite:0x7f800000=Infinity": 1,
+   "nonfinite:0xff800000=-Infinity": 1,
+   "nonfinite:0x7fc00000=NaN": 1,
+   "seconds": 0.7
+  }
+ },
+ "syntax": {},
+ "corpus": {
+  "parse.jsonl": {
+   "rows": 60769,
+   "sha256": "b1f646d151dd7b16d5bd241233111e68c20ff54ee7298a3ef02702ee107de390"
+  },
+  "syntax.jsonl": {
+   "rows": 86,
+   "sha256": "b7d43def8e9e0734ab227c8a1045adf7661befa209522ad81dbad7e53b8a0a3a"
+  },
+  "print64.jsonl": {
+   "rows": 32429,
+   "sha256": "3d1fb8b5415481e66ef50c4b17c18576b6e408259f9286a684e275e0b3d97c6e"
+  },
+  "print32.jsonl": {
+   "rows": 29389,
+   "sha256": "501ced3c14dd79e3a58bed590b18fc0ef9934f327f36e02c538d1e01ea7b89e2"
+  }
+ }
+}

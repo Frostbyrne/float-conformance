@@ -1,0 +1,206 @@
+{"id": "famous/8", "s": "0.1", "len": 3, "want": "0x3fb999999999999a", "got": "0x3fb999999999999b", "ulp": 1, "op": "parse64", "cat": "PARSE_MISROUND"}
+{"id": "famous/9", "s": "0.2", "len": 3, "want": "0x3fc999999999999a", "got": "err:injected", "op": "parse64", "cat": "PARSE_REJECT"}
+{"id": "famous/10", "s": "0.3", "len": 3, "want": "0x3fd3333333333333", "got": "0xZZ", "why": "malformed bits", "op": "parse64", "cat": "ERROR"}
+{"id": "extreme/1", "s": "1e-400", "len": 6, "want": "0x0000000000000000", "got": "err:range", "op": "parse64", "cat": "PARSE_REJECT_RANGE"}
+{"id": "extreme/2", "s": "1e400", "len": 5, "want": "0x7ff0000000000000", "got": "no response in 5s", "op": "parse64", "cat": "TIMEOUT"}
+{"id": "extreme/7", "s": "123e-999999999", "len": 14, "want": "0x0000000000000000", "got": "EOF from harness (exit 3)", "op": "parse64", "cat": "CRASH"}
+{"id": "halfway-neighbour/28", "b": "0x00a0b0317adac022", "ref": "1.1882431984666885e-305", "got": "1.1882431984666886e-305", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/501", "b": "0x0f19e43ff9140033", "ref": "6.361833758916264e-236", "got": "6.36183e-236", "parses_to": "0x0f19e43ef86ae5ae", "ulp": 4306049669, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/504", "b": "0x0f26b6f0935f7a44", "ref": "1.1162427666137334e-235", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/520", "b": "0x0fa0669d4bbe9833", "ref": "2.063285844041512e-233", "got": "2.06329e-233", "parses_to": "0x0fa0669f75fbfd48", "ulp": 9298601237, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/554", "b": "0x1095e218631ab833", "ref": "9.020982251341856e-229", "got": "9.02098e-229", "parses_to": "0x1095e218077a8034", "ulp": 1537226751, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/598", "b": "0x11fa551b2fcc0922", "ref": "4.5529660541843864e-222", "got": "4.5529660541843865e-222", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/627", "b": "0x12ef98211fa98122", "ref": "1.7900339524781083e-217", "got": "1.7900339524781084e-217", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/655", "b": "0x13c3fe0a11413433", "ref": "1.8558237835347142e-213", "got": "1.85582e-213", "parses_to": "0x13c3fe07656e2e35", "ulp": 11472668158, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/697", "b": "0x14f7dc26d157c144", "ref": "1.1612155552900298e-207", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/818", "b": "0x1892b207eee7a011", "ref": "2.622516866664487e-190", "got": "2.6225168666644868e-190", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/1080", "b": "0x208bfc6445407344", "ref": "6.679309286734999e-152", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/1119", "b": "0x21cdaedce845e333", "ref": "7.428493649000685e-146", "got": "7.42849e-146", "parses_to": "0x21cdaedbf3a5c253", "ulp": 4104134880, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/1211", "b": "0x24822fd4949a7744", "ref": "8.006986689206258e-133", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/1261", "b": "0x26149fca897ef733", "ref": "3.046762430717019e-125", "got": "3.04676e-125", "parses_to": "0x26149fc975716534", "ulp": 4631400959, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/1338", "b": "0x285f939908786922", "ref": "3.2055782837259145e-114", "got": "3.2055782837259146e-114", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/1361", "b": "0x2912f3cd5cf75544", "ref": "7.880698745122902e-111", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/1535", "b": "0x2e61f121c1615933", "ref": "2.8861585388087256e-85", "got": "2.88616e-85", "parses_to": "0x2e61f12259c6eb2e", "ulp": 2556793339, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/1894", "b": "0x3938cc12881f2211", "ref": "4.775758868818001e-33", "got": "4.7757588688180008e-33", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/1999", "b": "0x3c629b44165aec11", "ref": "8.069286419665154e-18", "got": "8.0692864196651544e-18", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2055", "b": "0x3e225f9b9db80944", "ref": "2.1389532209238017e-9", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/2063", "b": "0x3e6df84afe7a1022", "ref": "5.5823278275114315e-8", "got": "5.5823278275114316e-08", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2114", "b": "0x3ffa49d8b966dd22", "ref": "1.6430289499529143e0", "got": "1.6430289499529142", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2310", "b": "0x45d4b0aacd986544", "ref": "2.561311094217983e28", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/2320", "b": "0x462552de51a42744", "ref": "8.447189753383182e29", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/2352", "b": "0x47256f57e7ec2333", "ref": "5.564827306094272e34", "got": "5.56483e+34", "parses_to": "0x47256f58960311be", "ulp": 2920738443, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/2377", "b": "0x47ff492b60c0c911", "ref": "6.65375765586979e38", "got": "6.6537576558697903e+38", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2421", "b": "0x493185e4dd212711", "ref": "3.907764807151279e44", "got": "3.9077648071512791e+44", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2477", "b": "0x4af2a623c4c2e033", "ref": "1.1163860830746948e53", "got": "1.11639e+53", "parses_to": "0x4af2a6280e847bf6", "ulp": 18417294275, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/2488", "b": "0x4b4884a3b90e6411", "ref": "4.696739311757248e54", "got": "4.6967393117572483e+54", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2491", "b": "0x4b64d9fd95bf0522", "ref": "1.5977435038825011e55", "got": "1.5977435038825012e+55", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2668", "b": "0x50ab913c5b268433", "ref": "4.0858603678378436e80", "got": "4.08586e+80", "parses_to": "0x50ab913c31833f6a", "ulp": 698565833, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/2913", "b": "0x5814ee2c7e342a22", "ref": "2.0617460673554386e116", "got": "2.0617460673554387e+116", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/3126", "b": "0x5e988eb2d1ea8433", "ref": "4.906372994309826e147", "got": "4.90637e+147", "parses_to": "0x5e988eb1d6793a85", "ulp": 4218505646, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/3267", "b": "0x62e058f95bc29a33", "ref": "1.9279705612430228e168", "got": "1.92797e+168", "parses_to": "0x62e058f90beb6f14", "ulp": 1339501343, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/3298", "b": "0x63d1227bdc3bd744", "ref": "6.62177005947131e172", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/3388", "b": "0x66859542604f2322", "ref": "7.336687812164825e185", "got": "7.336687812164826e+185", "nP": 16, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/3451", "b": "0x686a63e211368a44", "ref": "9.632286046866211e194", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/3609", "b": "0x6d3e50c322509b22", "ref": "1.6720963213059586e218", "got": "1.6720963213059585e+218", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/3707", "b": "0x7022e2118d50cc33", "ref": "1.4658161919509742e232", "got": "1.46582e+232", "parses_to": "0x7022e214c458850f", "ulp": 13808154844, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/3733", "b": "0x70f911244f1e5922", "ref": "1.5940366072692572e236", "got": "1.5940366072692573e+236", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/3768", "b": "0x720e77032f17d744", "ref": "2.5392542721852225e241", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/3793", "b": "0x72db400c5a57ea44", "ref": "1.860655617560484e245", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/3840", "b": "0x7423cca5ad270e33", "ref": "2.8351660037924685e251", "got": "2.83517e+251", "parses_to": "0x7423cca7815d0cad", "ulp": 7855275642, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/3954", "b": "0x77b28fad0b565833", "ref": "3.830390045708517e268", "got": "3.83039e+268", "parses_to": "0x77b28fad079f0986", "ulp": 62344877, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/3975", "b": "0x784a5ee7c6903522", "ref": "2.7863018664685053e271", "got": "2.7863018664685054e+271", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/3995", "b": "0x78ed22d0cfdaf544", "ref": "3.1523612224527793e274", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/4042", "b": "0x7a55a13241bee022", "ref": "1.9631158225546695e281", "got": "1.9631158225546696e+281", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/4119", "b": "0x7ca62a3ebfeecd33", "ref": "2.7648650217327692e292", "got": "2.76487e+292", "parses_to": "0x7ca62a415d7f43a3", "ulp": 11233425008, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "halfway-neighbour/4145", "b": "0x7d701c8bee165644", "ref": "1.646387273234757e296", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/4182", "b": "0x7e98216dc6098044", "ref": "6.464031379643988e301", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "halfway-neighbour/4195", "b": "0x7f086d449ac00544", "ref": "8.375538087951922e303", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/4323", "b": "0x2d9206a7f4da3533", "ref": "3.5396528135057966e-89", "got": "3.53965e-89", "parses_to": "0x2d9206a70477c829", "ulp": 4032982282, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/4441", "b": "0x0b3292a95e8c6722", "ref": "9.895627166425051e-255", "got": "9.895627166425052e-255", "nP": 16, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/4458", "b": "0x530fa18f10ccdf33", "ref": "1.2886733357924503e92", "got": "1.28867e+92", "parses_to": "0x530fa189b31b075e", "ulp": 23046772693, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/4510", "b": "0x70e8c2d2a97a3144", "ref": "7.872909787072104e235", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/4741", "b": "0x4f14f47406970311", "ref": "9.256023862998612e72", "got": "9.2560238629986121e+72", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/5144", "b": "0xd7525fb91ae0ae33", "ref": "4.4187575675786655e112", "got": "-4.41876e+112", "parses_to": "0xd7525fb9c491b9dd", "ulp": 2846952362, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/5624", "b": "0xa3e2523082912111", "ref": "7.877027982559257e-136", "got": "-7.8770279825592566e-136", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/5670", "b": "0xc0ffaf96d2640344", "ref": "1.2978542636491085e5", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/5733", "b": "0xd38d557bfe20c011", "ref": "3.059417955481544e94", "got": "-3.0594179554815441e+94", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/5775", "b": "0x5a8c730a7e577b33", "ref": "1.5406392696307872e128", "got": "1.54064e+128", "parses_to": "0x5a8c730b609d8fdb", "ulp": 3796243624, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/5793", "b": "0xf008a768766daa11", "ref": "4.784460545165649e231", "got": "-4.7844605451656487e+231", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/5794", "b": "0x3f197232cc2f3a33", "ref": "9.70691208259454e-5", "got": "9.70691e-05", "parses_to": "0x3f19723270974c1f", "ulp": 1536683540, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/5916", "b": "0x791cf59eb108cb44", "ref": "2.5066078996399338e275", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/5985", "b": "0xdb6eef5c8831e833", "ref": "2.7447216872491306e132", "got": "-2.74472e+132", "parses_to": "0xdb6eef5b492690b5", "ulp": 5352675198, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/5990", "b": "0xb49dbfee5421d222", "ref": "3.0332195065120308e-55", "got": "-3.0332195065120309e-55", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/6064", "b": "0x96c8d58f31329c44", "ref": "6.488784220086076e-199", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6066", "b": "0xc45f7ed10c12ff33", "ref": "2.323948658718552e21", "got": "-2.32395e+21", "parses_to": "0xc45f7ed23d0bda43", "ulp": 5116582672, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/6089", "b": "0xfd5d1b44b273fa44", "ref": "7.435770863026594e295", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6111", "b": "0x8d2498e081f8fd44", "ref": "2.356683257760317e-245", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6130", "b": "0x51a1d2853ebe3844", "ref": "1.7311458248847026e85", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6251", "b": "0x4b9855e50b26ca44", "ref": "1.4917634140582714e56", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6349", "b": "0xf159ed91c70d3e33", "ref": "1.0552265369595558e238", "got": "-1.05523e+238", "parses_to": "0xf159ed975aa211fc", "ulp": 23950840777, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/6449", "b": "0x8e44ee78cf394b33", "ref": "6.278190041993827e-240", "got": "-6.27819e-240", "parses_to": "0x8e44ee78ccdff715", "ulp": 39408670, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/6508", "b": "0x557034932265ff11", "ref": "3.629589245926985e103", "got": "3.6295892459269853e+103", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/6616", "b": "0x0e9163452fc7fb44", "ref": "1.6688889568024112e-238", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6620", "b": "0x43f88ec6279f8111", "ref": "2.83131132333639e19", "got": "2.8313113233363898e+19", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/6647", "b": "0x77f3bae1dc5e9b44", "ref": "6.514534863352223e269", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6718", "b": "0xb85e4608e01b4a33", "ref": "3.558641395619613e-37", "got": "-3.55864e-37", "parses_to": "0xb85e460818eac7f7", "ulp": 3341845052, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/6887", "b": "0xaa861d8965bff511", "ref": "7.714110700456585e-104", "got": "-7.7141107004565853e-104", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/6891", "b": "0x5821863025f4f444", "ref": "3.452437704958361e116", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6956", "b": "0x8dfd138101b07c44", "ref": "2.7253415847368657e-241", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/6967", "b": "0xaf913315c8805622", "ref": "1.4505685808311238e-79", "got": "-1.4505685808311239e-79", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/7223", "b": "0x959c6ece62affb22", "ref": "1.4169781316480845e-204", "got": "-1.4169781316480846e-204", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/7282", "b": "0x90417e3a998ef744", "ref": "2.2535108285456115e-230", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/7348", "b": "0xf325b0024b5bdb11", "ref": "4.738672114259994e246", "got": "-4.7386721142599937e+246", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/7404", "b": "0xc6c626ec90cd5a33", "ref": "8.985937899465273e32", "got": "-8.98594e+32", "parses_to": "0xc6c626ece7ada0fc", "ulp": 1457538761, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/7475", "b": "0xe25ae3c561e4e033", "ref": "6.1938984845649915e165", "got": "-6.1939e+165", "parses_to": "0xe25ae3c5d04573d1", "ulp": 1851823006, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/7540", "b": "0xdb52587db4ba3733", "ref": "8.138636482721829e131", "got": "-8.13864e+131", "parses_to": "0xdb52587e39beac53", "ulp": 2231661856, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/7564", "b": "0xfb10c7e5b277a533", "ref": "6.238351420355755e284", "got": "-6.23835e+284", "parses_to": "0xfb10c7e5725dedbf", "ulp": 1075427188, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/7719", "b": "0xe67f0d869bc8a344", "ref": "5.2778689812455594e185", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/7724", "b": "0xe6446bb14fc33c11", "ref": "4.338478385967449e184", "got": "-4.3384783859674493e+184", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/7792", "b": "0x347ea725ffd4ac22", "ref": "7.8132679357016935e-56", "got": "7.8132679357016936e-56", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/7875", "b": "0x6a08ccaf8aada444", "ref": "6.074505950861406e202", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/7915", "b": "0xbce33878bfb7c344", "ref": "2.1339144320409457e-15", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/8004", "b": "0x6a044baef6bfae11", "ref": "4.971298233073747e202", "got": "4.9712982330737468e+202", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/8020", "b": "0xd396694a6e52e433", "ref": "4.674827062441806e94", "got": "-4.67483e+94", "parses_to": "0xd396694b5a97e42c", "ulp": 3963944953, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8064", "b": "0x35b7a3b1a577b211", "ref": "6.318263271594551e-50", "got": "6.3182632715945509e-50", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/8103", "b": "0x4ce6d97a30ebf644", "ref": "2.9374211333874356e62", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/8130", "b": "0x2b9b01799986e933", "ref": "1.2346898052612483e-98", "got": "1.23469e-98", "parses_to": "0x2b9b0179e0fd003f", "ulp": 1198921484, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8178", "b": "0x1cda9e4aadd18533", "ref": "1.1020548503819735e-169", "got": "1.10205e-169", "parses_to": "0x1cda9e43005121e9", "ulp": 32975643466, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8179", "b": "0xaf586c95079ae122", "ref": "1.2874210674428271e-80", "got": "-1.2874210674428272e-80", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8240", "b": "0xd913415cfa48eb33", "ref": "1.243051514342293e121", "got": "-1.24305e+121", "parses_to": "0xd913415b70bac887", "ulp": 6602760876, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8259", "b": "0x536c0a9bf3dcc633", "ref": "7.311542589828795e93", "got": "7.31154e+93", "parses_to": "0x536c0a9b4d38a314", "ulp": 2795774751, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8285", "b": "0x081a1d674e433a33", "ref": "1.235809573589077e-269", "got": "1.23581e-269", "parses_to": "0x081a1d67e5706a24", "ulp": 2536321009, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8369", "b": "0xbc08263c4e50ab22", "ref": "1.6364241298350584e-19", "got": "-1.6364241298350583e-19", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8399", "b": "0x42285dbc908dcd33", "ref": "5.232592698290078e10", "got": "5.23259e+10", "parses_to": "0x42285dbbbdc00000", "ulp": 3536702771, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8408", "b": "0xa0faf2e057bd5844", "ref": "8.232667263550233e-150", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/8440", "b": "0x35085cd773234822", "ref": "3.1794758095846596e-53", "got": "3.1794758095846597e-53", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8462", "b": "0x24fdf8c3d0025722", "ref": "1.6890162037315098e-130", "got": "1.6890162037315097e-130", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8528", "b": "0xbdaed8f669569822", "ref": "1.4027823427003966e-11", "got": "-1.4027823427003967e-11", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8560", "b": "0x8de6fd0ae4b0b733", "ref": "1.0773656695471276e-241", "got": "-1.07737e-241", "parses_to": "0x8de6fd10f2eedf20", "ulp": 26008758253, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/8845", "b": "0xcdc45ce355612d22", "ref": "4.2889154981239634e66", "got": "-4.2889154981239635e+66", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8994", "b": "0xe31b502020943d11", "ref": "2.576954970288675e169", "got": "-2.5769549702886749e+169", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/9119", "b": "0x4fe854e992762533", "ref": "8.804428459946357e76", "got": "8.80443e+76", "parses_to": "0x4fe854e9d9ddbffb", "ulp": 1197972168, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/9273", "b": "0xefcfa4b828bbc511", "ref": "3.838047297659953e230", "got": "-3.8380472976599531e+230", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/9374", "b": "0x76b11ad590081444", "ref": "5.386104285551393e263", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/9451", "b": "0x9c81b4e00518d844", "ref": "2.290900679201243e-171", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/9465", "b": "0x35dda65f728b9d33", "ref": "3.1698876042812714e-49", "got": "3.16989e-49", "parses_to": "0x35dda660ea7fe73d", "ulp": 6307465738, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/9509", "b": "0x54a516e1bc59de44", "ref": "5.765970745551315e99", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/9571", "b": "0x15c1a641a3c34222", "ref": "7.036616004435488e-204", "got": "7.036616004435489e-204", "nP": 16, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/9640", "b": "0xfaca897b2eaf2233", "ref": "3.082892267978216e283", "got": "-3.08289e+283", "parses_to": "0xfaca8979e7271d81", "ulp": 5495063730, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/9662", "b": "0xead6b86f2da2f833", "ref": "4.559045259416206e206", "got": "-4.55905e+206", "parses_to": "0xead6b870ba0043e6", "ulp": 6649891763, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/9986", "b": "0x1377bdac7dce4c11", "ref": "6.886848445947481e-215", "got": "6.8868484459474807e-215", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/9995", "b": "0x9ba69fb77b60a233", "ref": "1.7865693685577595e-175", "got": "-1.78657e-175", "parses_to": "0x9ba69fb80187d960", "ulp": 2250716973, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/10208", "b": "0xf9704dbd67667a11", "ref": "9.03153230602119e276", "got": "-9.0315323060211909e+276", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/10337", "b": "0xaf94dd89b9fb9a22", "ref": "1.7597359642289774e-79", "got": "-1.7597359642289775e-79", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10454", "b": "0x478b32597a6d5e11", "ref": "4.518823195407201e36", "got": "4.5188231954072009e+36", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/10648", "b": "0x6fe7eef71a2d0233", "ref": "1.1611602039679483e231", "got": "1.16116e+231", "parses_to": "0x6fe7eef6d3a471f8", "ulp": 1183354939, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/10681", "b": "0x8e9f3200cd1f1b33", "ref": "2.9941458624200792e-238", "got": "-2.99415e-238", "parses_to": "0x8e9f3203a05cb8b9", "ulp": 12133965190, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/10737", "b": "0x3ad165d83ceb1633", "ref": "2.2486169251938555e-25", "got": "2.24862e-25", "parses_to": "0x3ad165d9cc0d0c04", "ulp": 6696334801, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/10788", "b": "0xe6a1fbf6c8ae6d11", "ref": "2.445340197777101e186", "got": "-2.4453401977771008e+186", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/10889", "b": "0x565c2509ca660211", "ref": "1.032796577634897e108", "got": "1.0327965776348971e+108", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/11213", "b": "0xcfe521f81a3e3333", "ref": "7.646870491191458e76", "got": "-7.64687e+76", "parses_to": "0xcfe521f8037805d6", "ulp": 382086493, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/11264", "b": "0x57f4d8cbf88f6933", "ref": "5.133801246695317e115", "got": "5.1338e+115", "parses_to": "0x57f4d8cba3a04acf", "ulp": 1424957028, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/11413", "b": "0xf1910f2dff77eb22", "ref": "1.1108557561166712e239", "got": "-1.1108557561166713e+239", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11462", "b": "0xca23d0cc03746722", "ref": "1.4480275421292857e49", "got": "-1.4480275421292858e+49", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11704", "b": "0x793c2cab31c70c44", "ref": "9.754658416771583e275", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/11875", "b": "0xef5a4f8759694422", "ref": "2.4931502772494928e228", "got": "-2.4931502772494929e+228", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11939", "b": "0x0110932d5cc9f033", "ref": "1.51062122532321e-303", "got": "1.51062e-303", "parses_to": "0x0110932c7b3a08ce", "ulp": 3784304485, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/12006", "b": "0x4b6e36263cd9b622", "ref": "2.3149510577718372e55", "got": "2.3149510577718373e+55", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12084", "b": "0x7afeb1197bed8e33", "ref": "2.8524511421727792e284", "got": "2.85245e+284", "parses_to": "0x7afeb118adbe5a2a", "ulp": 3459200009, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "random/12173", "b": "0x1ef13366efed8c22", "ref": "1.2234625677453717e-159", "got": "1.2234625677453716e-159", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12216", "b": "0x67af05c27c6a1911", "ref": "2.764420095860939e191", "got": "2.7644200958609389e+191", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/12234", "b": "0xbe67f84dba2bb144", "ref": "4.464748506135248e-8", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/12651", "b": "0xba394cfa94f0a122", "ref": "3.1933971168678544e-28", "got": "-3.1933971168678545e-28", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12660", "b": "0x8dd2efa21ee01022", "ref": "4.4372437685410356e-242", "got": "-4.4372437685410357e-242", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12683", "b": "0x25297518c4d5bc44", "ref": "1.1476939196540463e-129", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/12715", "b": "0x1e59839fcaee4422", "ref": "1.7722442403779056e-162", "got": "1.7722442403779057e-162", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12991", "b": "0x5827c9109e6c8e44", "ref": "4.685964328203738e116", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/13497", "b": "0xb4ba9e9f226a1c44", "ref": "1.0856318578455712e-54", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/13769", "b": "0xaab15d663b3e6f11", "ref": "4.845652958428847e-103", "got": "-4.8456529584288469e-103", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/13834", "b": "0xabe68e37385bc744", "ref": "3.299927871943808e-97", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/13947", "b": "0xeb46f5fa6f8c0c44", "ref": "5.89732446632422e208", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/14104", "b": "0x41e0acd5d94f1522", "ref": "2.2380991464713297e9", "got": "2238099146.4713298", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14236", "b": "0x6885ad5b5b3c8e11", "ref": "3.164826392986545e195", "got": "3.1648263929865448e+195", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/14324", "b": "0x2552d9bc14a6a444", "ref": "6.798691590710101e-129", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/14360", "b": "0xc8c5b07b67354211", "ref": "3.778823464150621e42", "got": "-3.7788234641506207e+42", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/14393", "b": "0xc0130d1286c8bc11", "ref": "4.762765985490675e0", "got": "-4.7627659854906748", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/14629", "b": "0xe70e0aab1f8bc922", "ref": "2.6142759705648988e188", "got": "-2.6142759705648989e+188", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14667", "b": "0x7c9c2c5ecd045544", "ref": "1.7571703373517228e292", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/14976", "b": "0xb5bea4658bd2a544", "ref": "8.189932256867673e-50", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/15410", "b": "0x3e058f284f46dc11", "ref": "6.27455558477311e-10", "got": "6.2745555847731103e-10", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/15446", "b": "0x2d1f35cd794f4422", "ref": "2.3939628839834058e-91", "got": "2.3939628839834057e-91", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15466", "b": "0x3067d822b80aef44", "ref": "1.6473857532536452e-75", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/15484", "b": "0x161c3da1b17b5a44", "ref": "3.6029573862711646e-202", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/15492", "b": "0xf56f4ddfd7b12a44", "ref": "4.700335688198076e257", "got": "err:nope", "why": "print error", "op": "print64", "cat": "ERROR"}
+{"id": "random/15605", "b": "0x51a92b13ec236d22", "ref": "2.4446810263406574e85", "got": "2.4446810263406575e+85", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15635", "b": "0x070f7e7639721022", "ref": "1.1370555251833908e-274", "got": "1.1370555251833907e-274", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16008", "b": "0xa09484d36d756e22", "ref": "9.794341320378466e-152", "got": "-9.794341320378465e-152", "nP": 16, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16057", "b": "0x3d710752575bab11", "ref": "9.67963852511411e-13", "got": "9.6796385251141106e-13", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/16181", "b": "0x1596deed67046422", "ref": "1.1397891084673677e-204", "got": "1.1397891084673678e-204", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16808", "b": "0xa1541722e554f411", "ref": "3.92798853535836e-148", "got": "-3.9279885353583603e-148", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/16925", "b": "0xf860018800706311", "ref": "6.764697981473182e271", "got": "-6.7646979814731822e+271", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/17487", "b": "0xaf54f614f6d34e22", "ref": "1.1048886226018525e-80", "got": "-1.1048886226018526e-80", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17590", "b": "0x902666b84091b811", "ref": "7.21448886067915e-231", "got": "-7.2144888606791494e-231", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/18049", "b": "0xc991509cf1d73322", "ref": "2.4712643632648255e46", "got": "-2.4712643632648256e+46", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18125", "b": "0x075bb1dbb480ca22", "ref": "3.1996430474634845e-273", "got": "3.1996430474634846e-273", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18250", "b": "0x594d04b41d412222", "ref": "1.4986538196529847e122", "got": "1.4986538196529846e+122", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18400", "b": "0x80df2a363245b122", "ref": "1.7752110301526987e-304", "got": "-1.7752110301526988e-304", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18830", "b": "0x326a23f61abc1311", "ref": "7.756832557082322e-66", "got": "7.7568325570823222e-66", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/19008", "b": "0x57e0fe5366cce722", "ref": "2.0924263138413024e115", "got": "2.0924263138413025e+115", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/19213", "b": "0x1b366624bf11c511", "ref": "1.381882642757311e-177", "got": "1.3818826427573109e-177", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/19357", "b": "0x44b03ad489c11922", "ref": "7.664308986651102e22", "got": "7.664308986651101e+22", "nP": 16, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/19387", "b": "0x78fd90ecc8161122", "ref": "6.3977946337238866e274", "got": "6.3977946337238867e+274", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/19845", "b": "0x5368790d09982611", "ref": "6.381067066593229e93", "got": "6.3810670665932289e+93", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/20140", "b": "0x3055949c6bec6b11", "ref": "7.45491749772537e-76", "got": "7.4549174977253697e-76", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/20334", "b": "0x4be9bcbca2e56522", "ref": "5.0486049294016854e57", "got": "5.0486049294016855e+57", "nP": 17, "tie": false, "op": "print64", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/20443", "b": "0xe9d3d5c45e080111", "ref": "6.073092847821236e201", "got": "-6.0730928478212356e+201", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/22748", "b": "0xc8343aa5cad39f11", "ref": "6.883603404969064e39", "got": "-6.8836034049690635e+39", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/26271", "b": "0x0000000000004f11", "ref": "1.00004e-319", "got": "1.0000382737472671e-319", "nP": 17, "nstar": 6, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/26750", "b": "0x1eec1e43171a4a11", "ref": "1e-159", "got": "9.9999999999999999e-160", "nP": 17, "nstar": 1, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/27191", "b": "0x3d719799812dea11", "ref": "1e-12", "got": "9.9999999999999998e-13", "nP": 17, "nstar": 1, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/27451", "b": "0x4f81afd6ec0e1411", "ref": "1e75", "got": "9.9999999999999993e+74", "nP": 17, "nstar": 1, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/27663", "b": "0x5e09a06d06e26111", "ref": "9.999999999999999e144", "got": "9.9999999999999985e+144", "nP": 17, "nstar": 16, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "pow10/27937", "b": "0x7123a825c100dd11", "ref": "1e237", "got": "9.9999999999999994e+236", "nP": 17, "nstar": 1, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "subnormal/28163", "b": "0x0000000000000011", "ref": "8.4e-323", "got": "8.3991159793011913e-323", "nP": 17, "nstar": 2, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "subnormal/28193", "b": "0x0000000000000033", "ref": "2.5e-322", "got": "2.51973e-322", "nP": 6, "nstar": 2, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "subnormal/28284", "b": "0x0010000000000011", "ref": "2.22507385850721e-308", "got": "2.2250738585072098e-308", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "subnormal/28375", "b": "0x000b97c95854d611", "ref": "1.61219340035621e-308", "got": "1.6121934003562102e-308", "nP": 17, "nstar": 15, "closest_at_own_length": true, "op": "print64", "cat": "PRINT_NOT_SHORTEST"}

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3.14 -I "/home/frost/float-conformance/harness/misc/sqlite/harness.py" "$@"

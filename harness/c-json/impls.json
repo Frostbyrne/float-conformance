@@ -1,0 +1,11 @@
+{
+  "rapidjson": ["./cjson-harness", "rapidjson"],
+  "rapidjson-fullprec": ["./cjson-harness", "rapidjson-fullprec"],
+  "nlohmann-json": ["./cjson-harness", "nlohmann-json"],
+  "simdjson": ["./cjson-harness", "simdjson"],
+  "yyjson": ["./cjson-harness", "yyjson"],
+  "cjson": ["./cjson-harness", "cjson"],
+  "jansson": ["./cjson-harness", "jansson"],
+  "json-c": ["./cjson-harness", "json-c"],
+  "sajson": ["./cjson-harness", "sajson"]
+}

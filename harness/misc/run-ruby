@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/ruby --disable-gems "/home/frost/float-conformance/harness/misc/ruby/harness.rb" "$@"

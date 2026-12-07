@@ -1,0 +1,2 @@
+{"id": "extreme/23", "s": "-0", "len": 2, "want": "0x8000000000000000", "got": "0x0000000000000000", "ulp": 0, "why": "signed zero", "op": "parse64", "cat": "PARSE_MISROUND"}
+{"id": "syntax/74", "s": "-0", "len": 2, "want": "0x8000000000000000", "got": "0x0000000000000000", "ulp": 0, "why": "signed zero", "syntax_case": true, "op": "parse64", "cat": "PARSE_MISROUND"}

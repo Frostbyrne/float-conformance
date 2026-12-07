@@ -1,0 +1,8 @@
+{"glibc-strtod": ["./harness", "glibc-strtod"],
+ "libstdcxx-charconv": ["./harness", "libstdcxx-charconv"],
+ "fast_float": ["./harness", "fast_float"],
+ "double-conversion": ["./harness", "double-conversion"],
+ "ryu": ["./harness", "ryu"],
+ "ryu-parse": ["./harness", "ryu-parse"],
+ "dragonbox": ["./harness", "dragonbox"],
+ "fmt": ["./harness", "fmt"]}

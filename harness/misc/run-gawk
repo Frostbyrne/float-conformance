@@ -1,0 +1,2 @@
+#!/bin/sh
+GAWK=/usr/bin/gawk exec /usr/bin/python3.14 -I "/home/frost/float-conformance/harness/misc/awk/shim.py" "$@"

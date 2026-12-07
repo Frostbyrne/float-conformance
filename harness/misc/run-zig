@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/home/frost/float-conformance/harness/misc/zig/zig-harness" "$@"

@@ -1,0 +1,80 @@
+{"id": "halfway-neighbour/2759", "b": "0x48c2e2b4", "ref": "3.9912562e5", "got": "399125.63", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2798", "b": "0x499ff28a", "ref": "1.3102892e6", "got": "1310289.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2800", "b": "0x498a5ed2", "ref": "1.1335302e6", "got": "1133530.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2802", "b": "0x49c22e3a", "ref": "1.5907272e6", "got": "1590727.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2813", "b": "0x4a69f2d1", "ref": "3.8330122e6", "got": "3833012.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2819", "b": "0x4a6136f1", "ref": "3.6899162e6", "got": "3689916.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2829", "b": "0x4a000001", "ref": "2.0971522e6", "got": "2097152.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "halfway-neighbour/2894", "b": "0x4c44f37c", "ref": "5.162955e7", "got": "51629552.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2902", "b": "0x4c31e4ee", "ref": "4.663391e7", "got": "46633912.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2918", "b": "0x4cfc1410", "ref": "1.3216166e8", "got": "132161664.0", "nP": 9, "nstar": 8, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2935", "b": "0x4d1b374e", "ref": "1.627558e8", "got": "162755810.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2957", "b": "0x4d9a257a", "ref": "3.232684e8", "got": "323268420.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "halfway-neighbour/2987", "b": "0x4e87ddfc", "ref": "1.139736e9", "got": "1139736100.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/5289", "b": "0xc8ca39a4", "ref": "4.1415712e5", "got": "-414157.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/5894", "b": "0xca69cd7d", "ref": "3.8306232e6", "got": "-3830623.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/5950", "b": "0x4a584ce9", "ref": "3.5438662e6", "got": "3543866.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/6040", "b": "0x4cce9b16", "ref": "1.0832094e8", "got": "108320944.0", "nP": 9, "nstar": 8, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/6867", "b": "0xcca33a7a", "ref": "8.55787e7", "got": "-85578704.0", "nP": 8, "nstar": 6, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/6985", "b": "0xcc8c7394", "ref": "7.363702e7", "got": "-73637024.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/7300", "b": "0x4da92840", "ref": "3.547484e8", "got": "354748420.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/7793", "b": "0xca765f0d", "ref": "4.0365472e6", "got": "-4036547.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8048", "b": "0x4984461a", "ref": "1.0835872e6", "got": "1083587.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/8677", "b": "0x4fad79ea", "ref": "5.820896e9", "got": "5820896300.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/8687", "b": "0x4a6c95c5", "ref": "3.8762092e6", "got": "3876209.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10065", "b": "0xca2be35d", "ref": "2.8162152e6", "got": "-2816215.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10095", "b": "0xc9b1aeea", "ref": "1.4555812e6", "got": "-1455581.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10191", "b": "0xc8723e08", "ref": "2.4805612e5", "got": "-248056.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10495", "b": "0x4a58e879", "ref": "3.5538222e6", "got": "3553822.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/10820", "b": "0x4c200ba2", "ref": "4.195495e7", "got": "41954952.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/10920", "b": "0xca2eb3b9", "ref": "2.8623182e6", "got": "-2862318.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11168", "b": "0xca1c435d", "ref": "2.5602152e6", "got": "-2560215.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11319", "b": "0x4a186459", "ref": "2.4967902e6", "got": "2496790.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11509", "b": "0xcc17cd5c", "ref": "3.979403e7", "got": "-39794032.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/11786", "b": "0x4a41edb1", "ref": "3.1773242e6", "got": "3177324.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/11979", "b": "0xce035ab6", "ref": "5.5094e8", "got": "-550940030.0", "nP": 8, "nstar": 5, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/12363", "b": "0x4a145341", "ref": "2.4301602e6", "got": "2430160.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12546", "b": "0x4a6479b9", "ref": "3.7433422e6", "got": "3743342.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/12644", "b": "0xccec6f92", "ref": "1.2396046e8", "got": "-123960464.0", "nP": 9, "nstar": 8, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/12710", "b": "0xca650a15", "ref": "3.7525812e6", "got": "-3752581.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/13494", "b": "0x4c752de4", "ref": "6.427227e7", "got": "64272272.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/13716", "b": "0xc9e12092", "ref": "1.8442422e6", "got": "-1844242.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14210", "b": "0xca010199", "ref": "2.1136382e6", "got": "-2113638.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14331", "b": "0x4a29f4ad", "ref": "2.7845552e6", "got": "2784555.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14673", "b": "0xca7c73d5", "ref": "4.1361812e6", "got": "-4136181.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14825", "b": "0x45f14340", "ref": "7.7204062e3", "got": "7720.4063", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14829", "b": "0xc9bd1632", "ref": "1.5489982e6", "got": "-1548998.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/14875", "b": "0x49fe775a", "ref": "2.0845872e6", "got": "2084587.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15035", "b": "0x48f64fb4", "ref": "5.0444562e5", "got": "504445.63", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15204", "b": "0xccdc0706", "ref": "1.1535774e8", "got": "-115357744.0", "nP": 9, "nstar": 8, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/15368", "b": "0xca0b37e5", "ref": "2.2809532e6", "got": "-2280953.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15572", "b": "0x4a3b69a5", "ref": "3.0705692e6", "got": "3070569.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/15680", "b": "0x4c03d8ec", "ref": "3.456299e7", "got": "34562992.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/15707", "b": "0x4cef6f76", "ref": "1.255331e8", "got": "125533104.0", "nP": 9, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/16200", "b": "0x4844d308", "ref": "2.0154812e5", "got": "201548.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16220", "b": "0x4a4825f1", "ref": "3.2792282e6", "got": "3279228.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16362", "b": "0xcc8462ee", "ref": "6.940862e7", "got": "-69408624.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/16425", "b": "0x4a4d1931", "ref": "3.3603322e6", "got": "3360332.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/16715", "b": "0xcc1913a6", "ref": "4.012815e7", "got": "-40128152.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/16806", "b": "0xca70d8a5", "ref": "3.9460252e6", "got": "-3946025.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17004", "b": "0xca5fdfc1", "ref": "3.6679522e6", "got": "-3667952.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17202", "b": "0x4a0af389", "ref": "2.2765782e6", "got": "2276578.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17319", "b": "0x4a52fe79", "ref": "3.4569262e6", "got": "3456926.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17615", "b": "0x49920c72", "ref": "1.1964302e6", "got": "1196430.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/17812", "b": "0x4a52cc45", "ref": "3.4537132e6", "got": "3453713.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18029", "b": "0x48d399e4", "ref": "4.3335912e5", "got": "433359.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/18978", "b": "0xcc89cfd6", "ref": "7.22531e7", "got": "-72253104.0", "nP": 8, "nstar": 6, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/19647", "b": "0x4caefc16", "ref": "9.174238e7", "got": "91742384.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/19772", "b": "0xcd84632a", "ref": "2.776364e8", "got": "-277636420.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/20264", "b": "0x49aca59a", "ref": "1.4143232e6", "got": "1414323.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/20497", "b": "0x48d0b9b4", "ref": "4.2746962e5", "got": "427469.63", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/20765", "b": "0x46c60720", "ref": "2.5347562e4", "got": "25347.563", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/20778", "b": "0xcc7778e2", "ref": "6.487335e7", "got": "-64873352.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/20915", "b": "0xcc6f8a6a", "ref": "6.279415e7", "got": "-62794152.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/20953", "b": "0x48b2a724", "ref": "3.6588112e5", "got": "365881.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/21145", "b": "0x4a07fd21", "ref": "2.2280402e6", "got": "2228040.3", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/21417", "b": "0xc8f20a84", "ref": "4.9570012e5", "got": "-495700.13", "nP": 8, "tie": true, "op": "print32", "cat": "PRINT_NOT_CLOSEST"}
+{"id": "random/22542", "b": "0xcda889a8", "ref": "3.534492e8", "got": "-353449220.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/22698", "b": "0x4c2e207a", "ref": "4.564631e7", "got": "45646312.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/23839", "b": "0x4cf38778", "ref": "1.2767942e8", "got": "127679424.0", "nP": 9, "nstar": 8, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}
+{"id": "random/24697", "b": "0x4c7568f4", "ref": "6.433275e7", "got": "64332752.0", "nP": 8, "nstar": 7, "closest_at_own_length": true, "op": "print32", "cat": "PRINT_NOT_SHORTEST"}

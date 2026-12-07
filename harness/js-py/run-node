@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /home/frost/.local/share/paseo-node/bin/node "$(dirname "$0")/harness.mjs" "$@"

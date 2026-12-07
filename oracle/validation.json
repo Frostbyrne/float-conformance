@@ -1,0 +1,105 @@
+{
+ "python": "3.14.6 (main, Jun 24 2026, 15:45:42) [GCC 16.1.1 20260430]",
+ "random_vs_float": {
+  "n": 1000000,
+  "seed": 20261207,
+  "disagreements": 0,
+  "examples": [],
+  "seconds": 103.1
+ },
+ "shortest_vs_repr": {
+  "f64": {
+   "n": 199888,
+   "mismatch": 0,
+   "ties": 93,
+   "examples": []
+  },
+  "f32": {
+   "n": 199229,
+   "mismatch": 0,
+   "ties": 796,
+   "examples": [],
+   "reference": "numpy 2.5.1 float32 repr (Dragon4 unique)"
+  }
+ },
+ "tao": {
+  "files": {
+   "exhaustive-float16.txt": {
+    "lines": 31745,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "freetype-2-7.txt": {
+    "lines": 3566,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "google-double-conversion.txt": {
+    "lines": 564745,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "google-wuffs.txt": {
+    "lines": 10744,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "ibm-fpgen.txt": {
+    "lines": 102792,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "lemire-fast-double-parser.txt": {
+    "lines": 94313,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "lemire-fast-float.txt": {
+    "lines": 3299,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "more-test-cases.txt": {
+    "lines": 60,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "remyoudompheng-fptest-0.txt": {
+    "lines": 1000000,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "remyoudompheng-fptest-1.txt": {
+    "lines": 1000000,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "remyoudompheng-fptest-2.txt": {
+    "lines": 1000000,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "remyoudompheng-fptest-3.txt": {
+    "lines": 885708,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "tencent-rapidjson.txt": {
+    "lines": 3563,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   },
+   "ulfjack-ryu.txt": {
+    "lines": 599458,
+    "f64_mismatch": 0,
+    "f32_mismatch": 0
+   }
+  },
+  "total": 5299993,
+  "f64_mismatch": 0,
+  "f32_mismatch": 0,
+  "examples": [],
+  "seconds": 162.1,
+  "sha": "55d79b184b7d8fac2e143e89dc19b766ec4e54b8"
+ }
+}

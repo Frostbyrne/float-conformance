@@ -1,0 +1,3 @@
+{"id": "halfway-neighbour/140", "b": "0x0410000000000000", "ref": "4.1045368012983762e-289", "got": "4.104536801298376E-289", "parses_to": "0x040fffffffffffff", "ulp": 1, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "pow2/25244", "b": "0x3e60000000000000", "ref": "2.9802322387695312e-8", "got": "2.980232238769531E-08", "parses_to": "0x3e5fffffffffffff", "ulp": 1, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}
+{"id": "negative/30569", "b": "0x8410000000000000", "ref": "4.1045368012983762e-289", "got": "-4.104536801298376E-289", "parses_to": "0x840fffffffffffff", "ulp": 1, "op": "print64", "cat": "PRINT_NOT_ROUNDTRIP"}

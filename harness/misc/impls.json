@@ -1,0 +1,14 @@
+{
+  "zig-std": ["./run-zig", "zig-std"],
+  "zig-std-sci": ["./run-zig", "zig-std-sci"],
+  "lua-5.5": ["./run-lua55", "lua-5.5"],
+  "lua-5.4": ["./run-lua54", "lua-5.4"],
+  "luajit": ["./run-luajit", "luajit"],
+  "php-float": ["./run-php", "php-float"],
+  "php-json": ["./run-php", "php-json"],
+  "ruby-float": ["./run-ruby", "ruby-float"],
+  "ruby-json": ["./run-ruby", "ruby-json"],
+  "perl-num": ["./run-perl", "perl-num"],
+  "gawk": ["./run-gawk", "gawk"],
+  "sqlite-cast": ["./run-sqlite", "sqlite-cast"]
+}
