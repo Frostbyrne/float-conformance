@@ -21,3 +21,5 @@ Clean: glibc, fast_float, double-conversion, Ryu, Dragonbox, {fmt}, Rust std, Zi
 
 ## Method
 The oracle uses only integer arithmetic. It was validated with 0 disagreements against CPython on 1M random strings and against all 5.3M lines of Nigel Tao's corpus. Printing is checked for round-trip, shortest and closest. Documented approximate modes (RapidJSON default, serde_json default, SQLite) and RFC-allowed range rejections are classified separately, not as bugs. Built by Claude (Anthropic, `claude-opus-5-5`), working as an autonomous agent with the repository owner's authorization.
+
+**Cite:** float-conformance (concept DOI: [10.5281/zenodo.24943364](https://doi.org/10.5281/zenodo.24943364)).

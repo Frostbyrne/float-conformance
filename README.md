@@ -1,5 +1,7 @@
 # float-conformance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943364.svg)](https://doi.org/10.5281/zenodo.24943364)
+
 A cross-language conformance and differential-testing lab for **floating-point ↔ decimal text conversion**. It checks number parsing (binary64 and binary32, round to nearest, ties to even) and shortest round-trip printing in **58 implementations**: language runtimes and standard libraries, specialist libraries (fast_float, double-conversion, Ryu, Dragonbox, {fmt}), and the **JSON libraries** that often hand-roll their own number code.
 
 The reference is an **exact integer/rational oracle**. It was validated against CPython `float()` on 1,000,000 random strings and against all 5,299,993 lines of Nigel Tao's parse-number-fxx-test-data, for binary64 and binary32, with 0 disagreements. Each parse operation is tested on **5,360,848 inputs**: the Tao corpus plus generated halfway cases with up to 800 extra digits, subnormal and overflow boundaries, inputs of 100 to 20,000 digits, and exponent extremes. Printing is tested on 32,429 doubles and 29,389 floats.
