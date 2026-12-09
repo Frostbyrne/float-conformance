@@ -21,3 +21,17 @@ Ready-to-file upstream reports, one per finding. **Before filing, check each pro
 | Date | Item | Status |
 |---|---|---|
 | 2026-12-07 | all | drafted |
+| 2026-12-07 | 1 serde_json | filed https://github.com/serde-rs/json/issues/1385 |
+| 2026-12-07 | 2 goccy/go-json | filed https://github.com/goccy/go-json/issues/793 |
+| 2026-12-07 | 3 json-iterator | skipped: repository is archived (read-only) |
+| 2026-12-07 | 4 rapidjson | filed https://github.com/Tencent/rapidjson/issues/2442 |
+| 2026-12-07 | 5 lexical-core | skipped: AGENTS.md rejects LLM-made issues without human review |
+| 2026-12-07 | 6 numpy | skipped: numpy AI policy forbids AI-generated issue descriptions |
+| 2026-12-07 | 7 gson | filed https://github.com/google/gson/issues/3209 |
+| 2026-12-07 | 8 Newtonsoft.Json | filed https://github.com/JamesNK/Newtonsoft.Json/issues/3152 |
+| 2026-12-07 | 9 Ruby | needs a human: bugs.ruby-lang.org Redmine account |
+| 2026-12-07 | 10 php-src | filed https://github.com/php/php-src/issues/26144 (LLM paragraphs quoted per CONTRIBUTING) |
+| 2026-12-07 | 11 dotnet/runtime#134839 | comment https://github.com/dotnet/runtime/issues/134839#issuecomment-7484180406 |
+| 2026-12-07 | 12 orjson | skipped: issues disabled on ijl/orjson |
+
+| 2026-12-09 | php/php-src#26144: devnexen: low priority, "fuzzer territory"; prefers the fix upstream (zend_strtod derives from dtoa) to avoid divergence | acknowledged; no reply |
