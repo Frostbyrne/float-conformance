@@ -35,3 +35,4 @@ Ready-to-file upstream reports, one per finding. **Before filing, check each pro
 | 2026-12-07 | 12 orjson | skipped: issues disabled on ijl/orjson |
 
 | 2026-12-09 | php/php-src#26144: devnexen: low priority, "fuzzer territory"; prefers the fix upstream (zend_strtod derives from dtoa) to avoid divergence | acknowledged; no reply |
+| 2026-12-12 | 10 php-src | #26144 closed by us (not planned): the maintainers (devnexen, adapik) called it low impact, in fuzzer territory, and better fixed in upstream dtoa (David Gay). Closed with thanks; not escalated. |
